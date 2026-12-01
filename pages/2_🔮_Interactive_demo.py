@@ -240,6 +240,8 @@ def main():
             '''
             To highlight stroke teams, select them in this box
             or click on them in the interactive bar chart.
+            
+            To find out your team label, please contact Michael Allen (M.Allen@exeter.ac.uk) or Anna Laws (a.laws2@exeter.ac.uk).
             ''',
             help=''.join([
                 '🔍 - [Why are the team names numbers?]'
